@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sliding Door Auth</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <!-- LOGIN -->
+    <div class="panel login-panel">
+
+        <h1>Login</h1>
+
+        <input
+            type="email"
+            id="loginEmail"
+            placeholder="Email"
+        >
+
+        <input
+            type="password"
+            id="loginPassword"
+            placeholder="Password"
+        >
+
+        <button
+            class="auth-btn"
+            id="loginBtn"
+        >
+            Login
+        </button>
+
+    </div>
+
+    <!-- SIGNUP -->
+    <div class="panel signup-panel">
+
+        <h1>Signup</h1>
+
+        <input
+            type="text"
+            id="signupName"
+            placeholder="Full Name"
+        >
+
+        <input
+            type="email"
+            id="signupEmail"
+            placeholder="Email"
+        >
+
+        <input
+            type="password"
+            id="signupPassword"
+            placeholder="Password"
+        >
+
+        <button
+            class="auth-btn"
+            id="signupBtn"
+        >
+            Create Account
+        </button>
+
+    </div>
+
+    <!-- SLIDING DOOR -->
+    <div class="door" id="door">
+
+        <div class="game-box">
+
+            <h2>Tic Tac Toe</h2>
+
+            <!-- GAME BOARD -->
+            <div class="board" id="board">
+
+                <div class="cell" data-index="0"></div>
+                <div class="cell" data-index="1"></div>
+                <div class="cell" data-index="2"></div>
+
+                <div class="cell" data-index="3"></div>
+                <div class="cell" data-index="4"></div>
+                <div class="cell" data-index="5"></div>
+
+                <div class="cell" data-index="6"></div>
+                <div class="cell" data-index="7"></div>
+                <div class="cell" data-index="8"></div>
+
+            </div>
+
+            <!-- SCORE -->
+            <div class="score-board">
+
+                <div>
+                    You:
+                    <span id="playerScore">0</span>
+                </div>
+
+                <div>
+                    AI:
+                    <span id="aiScore">0</span>
+                </div>
+
+                <div>
+                    Round:
+                    <span id="round">1</span>/5
+                </div>
+
+            </div>
+
+            <!-- STATUS -->
+            <h3 id="status">
+                Your Turn (X)
+            </h3>
+
+            <!-- RESET -->
+            <button id="resetMatch">
+                Reset Match
+            </button>
+
+        </div>
+
+        <!-- SWITCH BUTTONS -->
+        <div class="switch-btns">
+
+            <button id="showLogin">
+                ◀ Login
+            </button>
+
+            <button id="showSignup">
+                Signup ▶
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+<!-- Firebase (next phase) -->
+ <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+<script type="module" src="firebase.js"></script>
+
+</body>
+</html>

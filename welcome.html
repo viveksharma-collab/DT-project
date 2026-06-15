@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Welcome</title>
+
+<style>
+body{
+    margin:0;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#050816,#0f172a,#111827);
+    font-family:Segoe UI,sans-serif;
+}
+
+.card{
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(20px);
+    padding:40px;
+    border-radius:25px;
+    color:white;
+    text-align:center;
+    width:500px;
+}
+
+h1{
+    font-size:40px;
+}
+
+p{
+    font-size:22px;
+}
+</style>
+
+</head>
+<body>
+
+<div class="card">
+
+    <h1 id="welcomeText"></h1>
+
+    <p>
+        🎉 Thank You For Login
+    </p>
+
+    <p>
+        Welcome To DoorAuth 🚀
+    </p>
+
+</div>
+
+<script>
+
+const name =
+localStorage.getItem("userName");
+
+document.getElementById("welcomeText").innerText =
+`Hello ${name || "User"} 👋`;
+
+</script>
+
+</body>
+</html>
